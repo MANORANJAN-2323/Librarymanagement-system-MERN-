@@ -1,0 +1,41 @@
+.Edituser-outerlayer {
+  z-index: 1;
+}
+
+.Edituser-form {
+  width: 350px;
+  margin: 80px auto;
+  background: #e8dfd6;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.2);
+}
+
+/* LABEL */
+.Edituser-label {
+  display: inline-block;
+  width: 100px;
+  text-align: right;
+  margin-right: 10px;
+  color: #ff6600;
+}
+
+/* INPUT */
+.Edituser-input {
+  width: 180px;
+  padding: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #ff6600;
+  border-radius: 3px;
+}
+
+/* BUTTON */
+.Edituser-button {
+  margin: 5px;
+  padding: 6px 15px;
+  background: linear-gradient(#ff9900, #cc6600);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

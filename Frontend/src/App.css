@@ -1,0 +1,227 @@
+/* RESET */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7fa;
+}
+
+/* 🔹 NAVBAR CONTAINER */
+.container {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+  padding: 15px 40px;
+
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* LOGO */
+.container h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* NAV LINKS */
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.link:hover {
+  color: #2563eb;
+}
+
+/* BODY SECTION */
+.body-section {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* 🔘 BUTTON */
+.button {
+  padding: 10px 20px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  color: white;
+  transition: 0.3s;
+}
+
+.button:hover {
+  transform: scale(1.05);
+}
+
+/* ========================= */
+/* 🔥 CRUD PAGE DESIGN */
+/* ========================= */
+
+.App-design {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 40px 20px;
+  position: relative;
+}
+
+/* SIDE IMAGES */
+.App-design::before,
+.App-design::after {
+  content: "";
+  position: absolute;
+  top: 120px;
+  width: 250px;
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+  opacity: 0.2;
+}
+
+.App-design::before {
+  left: 40px;
+  background-image: url("https://images.unsplash.com/photo-1524578271613-d550eacf6090");
+}
+
+.App-design::after {
+  right: 40px;
+  background-image: url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f");
+}
+
+/* CONTENT WRAPPER */
+.App-design > * {
+  width: 100%;
+  max-width: 500px;
+  z-index: 1;
+}
+
+/* HEADING */
+.heading-design1 {
+  text-align: center;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  font-size: 26px;
+  color: #2563eb;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* ICON */
+.heading-design1::before {
+  content: "📚";
+  display: block;
+  font-size: 40px;
+}
+
+/* SUBHEADING */
+.subheading-design1 {
+  text-align: center;
+  margin: 15px 0;
+  color: #555;
+}
+
+/* FORM */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+input:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+/* TABLE */
+.viewheading-design1 {
+  text-align: center;
+  margin-top: 30px;
+}
+
+table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #2563eb;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f1f5f9;
+}
+
+/* ACTION BUTTONS */
+.edit-btn {
+  background: #22c55e;
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin: 2px;
+  color: white;
+  border: none;
+}
+
+.delete-btn {
+  background: #ef4444;
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin: 2px;
+  color: white;
+  border: none;
+}
+
+/* BACK BUTTON */
+.back-btn-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.back-btn-container .button {
+  width: auto;
+}
